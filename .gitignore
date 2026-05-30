@@ -1,0 +1,13 @@
+
+data2/
+*.TIF
+*.tif
+industrial_vessels_v2024*.csv
+fishing-vessels-v3.csv
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

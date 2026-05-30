@@ -1,0 +1,5 @@
+Алгоритм,Accuracy,Precision,Recall,F1-score
+Gradient Boosting,0.833,0.8,0.886,0.841
+SVM (RBF Kernel),0.794,0.741,0.9,0.813
+Neural Network (ANN),0.794,0.759,0.857,0.805
+k-NN (k=15),0.804,0.771,0.864,0.815
