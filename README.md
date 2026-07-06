@@ -5,6 +5,10 @@ This repository contains the codebase and research materials for classifying fis
 
 A key focus of this project is identifying "dark vessels"—ships that disable their AIS transponders to hide illegal, unreported, and unregulated (IUU) fishing activities.
 
+## Awards & Recognition
+* **[1st Degree Diploma (Winner)](images/diploma.jpg)** — All-Ukrainian Competition of Student Scientific Works in the field of "Computer Science" (Specialty: Computer Science), awarded by Odesa National Maritime University.
+* **Scientific Advisor:** Assoc. Prof., Cand. of Sc. Maryna Rozum.
+
 ## Table of Contents
 - [Overview](#overview)
 - [Data Sources](#data-sources)
